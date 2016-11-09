@@ -22,6 +22,8 @@ All these feature are including into the Transifex platform, these very useful t
 
 Thera a good examples of open-source projects that using the Transifex platform, as the following:
 
+* [WP-Translations](http://wp-translations.org/), is a community that aims to be a bridge between developers and translators. We are dedicated entirely to translate WordPress, it’s themes, plugins and documentations.
+
 * [Plone Intranet](https://www.transifex.com/plone/plone-intranet/), is the code name for Quaive, a Social Intranet Collaboration Solution based on Plone.
 
 * [Plone 5 Training](https://www.transifex.com/plone/plone5-training/), A collection of Plone 5 trainings developed and created by the Plone Community.
@@ -29,8 +31,6 @@ Thera a good examples of open-source projects that using the Transifex platform,
 * [Plone 4 Training](https://www.transifex.com/plone/plone4-training/), A collection of Plone 4 trainings developed and created by the Plone Community.
 
 * [Plone 5 Documentation](https://www.transifex.com/plone/plone5-doc/), The translation of Plone 5 Documentation.
-
-* [WP-Translations](http://wp-translations.org/), is a community that aims to be a bridge between developers and translators. We are dedicated entirely to translate WordPress, it’s themes, plugins and documentations.
 
 
 ## Why Transifex?

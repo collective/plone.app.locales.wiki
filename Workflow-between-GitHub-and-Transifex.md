@@ -2,9 +2,11 @@
 
 Find out how to create a perfect workflow for the plone.app.locales package between GitHub & Transifex with the .TX Client command tool.
 
+
 ## Motivation
 
 This a proposal to improvement the concurrent Plone i18n workflow, using the Transifex platform and GitHub repository.
+
 
 ## Inspirations
 
@@ -18,11 +20,14 @@ There a several open-source projects that using different workflow for translati
 
 All these feature are including into the Transifex platform, these very useful to more people working on Plone translations process.
 
+
 ## Why Transifex?
+
 
 ### Thousands of Reasons
 
 Transifex is a dedicated platform for translation, trusted by the Open Source Community, so perfect for Plone projects.
+
 
 ### A Platform for Translator
 
@@ -38,6 +43,7 @@ The suggestions system use a globalized TM (Translation Memory) shared between a
 
 Every project as in Plone got is own use role system to easily manage them : coordinators, reviewers and translators and to create quality translations files.
 
+
 ### But also a platform for Developers
 
 Project can be linked to your .pot source file and every changes you do to it will automatically be reflected on Transifex side. No more hassle managing i18n files and getting in touch with translators, you’re free to spend your time coding.
@@ -45,6 +51,20 @@ Project can be linked to your .pot source file and every changes you do to it wi
 The Transifex dedicated command line client tool, integrates perfectly in your workflow. Like a Git or svn client simply push and pull to your local folder the translations and get everything ready for your next update.
 
 But enough talking, the best thing to do is using it isn’t it?
+
+
+## Proposal details
+
+The proposal details about this workflow improvement are:
+
+1. The Plone backend guys add i18n, generate / update the Gettext files (pot and po files).
+
+1. Using the transifex client (like a git command) to push the pot files (source translation) or translations (po files) to the transifex project.
+
+1. The Plone translators write his translations and later when the every Team language leader, example Spanish translation team leader, believes the translation is ready to use, then make a pull for translations made (po files) from transifex organizatation using transifex client into plone.app.locales package.
+
+1. Add a new commit and pull request, for wait to the maintainer guys or owner plone.app.locales package, that for check out and merge the pull request.
+
 
 ## Requirements
 
@@ -59,6 +79,7 @@ The following requirements are needed for works with this workflow proposal:
 - A update working copy of the plone.app.locales package from GitHub repository.
 
 - Update the pot and po files.
+
 
 ## Getting started
 
@@ -84,7 +105,7 @@ TODO.
 
 ## Push translations
 
-Then push the the Gettext files (pot and po files) to Transifex.
+Then push the Gettext files (pot and po files) to Transifex.
 
 TODO.
 

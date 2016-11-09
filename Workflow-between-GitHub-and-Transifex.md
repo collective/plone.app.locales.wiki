@@ -6,6 +6,17 @@ Find out how to create a perfect workflow for the plone.app.locales package betw
 
 This a proposal to improvement the concurrent Plone i18n workflow, using the Transifex platform and GitHub repository.
 
+## Inspirations
+
+There a several open-source projects that using different workflow for translations, using some features like: 
+
+* Translation Memory.
+
+* Terms vocabularies.
+
+* Machine translations.
+
+All these feature are including into the Transifex platform, these very useful to more people working on Plone translations process.
 
 ## Why Transifex?
 

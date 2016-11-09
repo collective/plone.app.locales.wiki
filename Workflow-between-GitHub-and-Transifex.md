@@ -12,13 +12,25 @@ This a proposal to improvement the concurrent Plone i18n workflow, using the Tra
 
 There a several open-source projects that using different workflow for translations, using some features like: 
 
-* Translation Memory.
+* [Translation memory](https://en.wikipedia.org/wiki/Translation_memory).
 
-* Terms vocabularies.
+* Terminology database (vocabularies).
 
-* Machine translations.
+* [Machine translation](https://en.wikipedia.org/wiki/Machine_translation).
 
 All these feature are including into the Transifex platform, these very useful to more people working on Plone translations process.
+
+Thera a good examples of open-source projects that using the Transifex platform, as the following:
+
+* [Plone Intranet](https://www.transifex.com/plone/plone-intranet/), is the code name for Quaive, a Social Intranet Collaboration Solution based on Plone.
+
+* [Plone 5 Training](https://www.transifex.com/plone/plone5-training/), A collection of Plone 5 trainings developed and created by the Plone Community.
+
+* [Plone 4 Training](https://www.transifex.com/plone/plone4-training/), A collection of Plone 4 trainings developed and created by the Plone Community.
+
+* [Plone 5 Documentation](https://www.transifex.com/plone/plone5-doc/), The translation of Plone 5 Documentation.
+
+* [WP-Translations](http://wp-translations.org/), is a community that aims to be a bridge between developers and translators. We are dedicated entirely to translate WordPress, it’s themes, plugins and documentations.
 
 
 ## Why Transifex?

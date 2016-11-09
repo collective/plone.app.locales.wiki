@@ -1,0 +1,90 @@
+# Workflow between GitHub/Transifex
+
+Find out how to create a perfect workflow for the plone.app.locales package between GitHub & Transifex with the .TX Client command tool.
+
+## Motivation
+
+This a proposal to improvement the concurrent Plone i18n workflow, using the Transifex platform and GitHub repository.
+
+
+## Why Transifex?
+
+### Thousands of Reasons
+
+Transifex is a dedicated platform for translation, trusted by the Open Source Community, so perfect for Plone projects.
+
+### A Platform for Translator
+
+Based on a cloud platform, no need to install anything on your computer.
+If you’re used to translate on your own locally, with Poedit, no problem, you can import your translated files.
+
+With a clear dashboard and the notifications system stay up to date is everything that happens to our projects.
+
+Transifex integrates lots of tools to create way to communicate between users, at every level of a project, from the management to the translation with tools like global announcements, discussions places (forums) for every languages.
+At the string level you have a detailed area (extracted from the source language file and the comments of the authors), a tag system, an history system, a glossary and the suggestions.
+
+The suggestions system use a globalized TM (Translation Memory) shared between all the projects of our community. It means a better uniformation of regular stings used in different projects but also a gain of time for every translators with the autocomplete of similar strings.
+
+Every project as in Plone got is own use role system to easily manage them : coordinators, reviewers and translators and to create quality translations files.
+
+### But also a platform for Developers
+
+Project can be linked to your .pot source file and every changes you do to it will automatically be reflected on Transifex side. No more hassle managing i18n files and getting in touch with translators, you’re free to spend your time coding.
+
+The Transifex dedicated command line client tool, integrates perfectly in your workflow. Like a Git or svn client simply push and pull to your local folder the translations and get everything ready for your next update.
+
+But enough talking, the best thing to do is using it isn’t it?
+
+## Requirements
+
+The following requirements are needed for works with this workflow proposal:
+
+- A GitHub account.
+
+- The TX client installed.
+
+- A Git tool.
+
+- A update working copy of the plone.app.locales package from GitHub repository.
+
+- Update the pot and po files.
+
+## Getting started
+
+### Install the .TX client
+
+TODO.
+
+### Configuration
+
+Configure the TX client
+
+TODO.
+
+### Initialize your project
+
+TODO.
+
+## Creates / updates the Gettext files
+
+Creates or updates the Gettext files (pot and po files) from the plone.app.locales package.
+
+TODO.
+
+## Push translations
+
+Then push the the Gettext files (pot and po files) to Transifex.
+
+TODO.
+
+## Pull translations
+
+Pulls translations (po files) from Transifex and creates the .mo files
+
+TODO.
+
+## Display or erase
+
+Display or erase Transifex resources / languages (translations) from Transifex.
+
+TODO.

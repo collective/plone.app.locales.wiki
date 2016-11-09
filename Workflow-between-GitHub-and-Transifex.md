@@ -77,6 +77,26 @@ The proposal details about this workflow improvement are:
 
 1. Add a new commit and pull request, for wait to the maintainer guys or owner plone.app.locales package, that for check out and merge the pull request.
 
+## Plone organization at Transifex
+
+**Our [Plone organization](https://www.transifex.com/plone/public/) into Transifex.**
+
+At the moment for Open source projects Transifex only support a specific version for every project, for example:
+
+* Plone 5 CMS.
+
+* Plone 5 Documentation.
+
+* Plone 5 someting.
+
+* Plone 4 CMS.
+
+* Plone 4 Documentation.
+
+* Plone 4 someting.
+
+Every Transifex project target to a specific github repository branch
+
 
 ## Requirements
 

@@ -1,3 +1,5 @@
+**WARNING: WORK IN PROCESS!!!**
+
 # Workflow between GitHub/Transifex
 
 Find out how to create a perfect workflow for the plone.app.locales package between GitHub & Transifex with the .TX Client command tool.

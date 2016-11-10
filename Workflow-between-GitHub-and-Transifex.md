@@ -104,15 +104,17 @@ Every Transifex project is configured with the Transifex client configuration fi
 
 The following requirements are needed for works with this workflow proposal:
 
-- A GitHub account.
-
-- The TX client installed.
-
 - A Git tool.
 
-- A update working copy of the plone.app.locales package from GitHub repository.
+- A [GitHub](https://github.com/) account.
+
+- A update working copy of the [plone.app.locales](https://github.com/collective/plone.app.locales/) package from GitHub repository.
 
 - Update the pot and po files.
+
+- A [Transifex](https://www.transifex.com/) account.
+
+- The TX client installed.
 
 
 ## Getting started

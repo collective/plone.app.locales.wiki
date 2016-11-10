@@ -121,11 +121,15 @@ The following requirements are needed for works with this workflow proposal:
 
 TODO.
 
-### Configuration
+## Configuration
 
 Configure the TX client
 
 TODO.
+
+### Request a new Transifex project
+
+You can request the creation of a new Transifex project via register a issue https://github.com/collective/plone.app.locales/issues/new.
 
 ### Initialize your project
 

@@ -83,7 +83,7 @@ The proposal details about this workflow improvement are:
 
 **Our [Plone organization](https://www.transifex.com/plone/public/) into Transifex.**
 
-At the moment for Open source projects Transifex only support a specific version for every project, for example:
+At the moment for Open source projects Transifex only support a specific version for every Transifex project, for example:
 
 * Plone 5 CMS.
 
@@ -97,7 +97,7 @@ At the moment for Open source projects Transifex only support a specific version
 
 * Plone 4 someting.
 
-Every Transifex project target to a specific github repository branch
+Every Transifex project is configured with the Transifex client configuration file (.tx/config) into a specific github repository branch.
 
 
 ## Requirements

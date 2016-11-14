@@ -184,9 +184,25 @@ Creates or updates the Gettext files (pot and po files) from the plone.app.local
 
 ## Push translations
 
-Then push the Gettext files (pot and po files) to Transifex.
+Then push the Gettext files (pot and po files) to the Transifex server using the tx push command:
 
-TODO.
+    $ tx push -s -t
+
+For push the Gettext files (pot files) to the Transifex server using the tx push command:
+
+    $ tx push -s
+
+For push the Gettext files (pot files) to the Transifex server using the tx push command:
+
+    $ tx push -s -r <myproject>.<myresource>
+
+For push the Gettext files (po files) to the Transifex server using the tx push command:
+
+    $ tx push -t
+
+For push the Gettext files (po files) for specific Transifex language to the Transifex's server using the tx push command:
+
+    $ tx push -t -l <mylanguage>
 
 ## Pull translations
 

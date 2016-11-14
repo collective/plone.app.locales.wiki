@@ -135,9 +135,11 @@ To use it, download the executable inside your project, open the cmd program tha
 
     $ cd \path\to\project\
 
+More details check out http://docs.transifex.com/client/setup/
+
 ## Configuration
 
-### Configure the TX client
+### Initialize your project
 
 To initialize a project, use the tx init command. This is very similar to the way most version control systems handle initialization. This command will create a Transifex project in the current directory.
 
@@ -158,6 +160,10 @@ Press Enter (changing the host name is not recommended)
 
 More details check out http://docs.transifex.com/client/init/#a-sample-client-init
 
+### Configure the TX client
+
+More details about configuration TX client, check out http://docs.transifex.com/client/config/
+
 ### Request a new Transifex project
 
 You can request the creation of a new Transifex project via register a issue https://github.com/collective/plone.app.locales/issues/new.
@@ -167,10 +173,6 @@ You can request the creation of a new Transifex project via register a issue htt
 You can request the creation of a new Transifex language via register a issue https://github.com/collective/plone.app.locales/issues/new.
 
 More details check out http://docs.transifex.com/projects/adding-and-removing-project-languages/
-
-### Initialize your project
-
-TODO.
 
 ## Creates / updates the Gettext files
 

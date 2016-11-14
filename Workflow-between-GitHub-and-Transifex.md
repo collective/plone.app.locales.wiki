@@ -235,4 +235,10 @@ For pull all translations (all po files) for specific Transifex language to the 
 
 Display or erase Transifex resources / languages (translations) from Transifex.
 
-More details check out http://wp-translations.org/display-erase/
+### Display or erase Commands Reference
+
+* http://docs.transifex.com/client/status/
+
+* http://docs.transifex.com/client/delete/
+
+* http://wp-translations.org/display-erase/

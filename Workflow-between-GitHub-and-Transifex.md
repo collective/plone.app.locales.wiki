@@ -207,13 +207,29 @@ For push the Gettext files (po files) for specific Transifex language to the Tra
 ### Push Command Reference
 
 * http://docs.transifex.com/client/push/
+
 * http://wp-translations.org/push-translations/
 
 ## Pull translations
 
-Pulls translations (po files) from Transifex and creates the .mo files
+Pulls all translations (all languages po files) to the Transifex server using the tx pull command:
 
-TODO.
+    $ tx pull -a
+
+For pull the Gettext files (po files) to the Transifex server using the tx pull command:
+
+    $ tx pull -r <myproject>.<myresource>
+
+For pull all translations (all po files) for specific Transifex language to the Transifex's server using the tx pull command:
+
+    $ tx pull -l <mylanguage>
+
+### Pull Command Reference
+
+* http://docs.transifex.com/client/pull/
+
+* http://wp-translations.org/pull-translations/
+
 
 ## Display or erase
 

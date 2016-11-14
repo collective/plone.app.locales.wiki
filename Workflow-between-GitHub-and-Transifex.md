@@ -216,6 +216,12 @@ Pulls all translations (all languages po files) to the Transifex server using th
 
     $ tx pull -a
 
+Pulls all translations (all languages po files) with the minimum percentage change to whatever you want (example, all translations are 100% done from the Transifex server) update as translation done from to the Transifex server using the tx pull command:
+
+    $ tx pull -a --minimum-perc=100
+
+
+
 For pull the Gettext files (po files) to the Transifex server using the tx pull command:
 
     $ tx pull -r <myproject>.<myresource>

@@ -204,6 +204,11 @@ For push the Gettext files (po files) for specific Transifex language to the Tra
 
     $ tx push -t -l <mylanguage>
 
+### Push Command Reference
+
+* http://docs.transifex.com/client/push/
+* http://wp-translations.org/push-translations/
+
 ## Pull translations
 
 Pulls translations (po files) from Transifex and creates the .mo files

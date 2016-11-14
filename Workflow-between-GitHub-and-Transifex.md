@@ -121,17 +121,52 @@ The following requirements are needed for works with this workflow proposal:
 
 ### Install the .TX client
 
-TODO.
+**Linux and Mac OS X installation**
+
+The Transifex Client is written in Python and most Unix-based systems have Python pre-installed. The easiest way to install it is with pip. Like most Python development tools, you probably want to install it inside a virtualenv, but you can surely install it as root using sudo.
+
+    $ sudo pip install transifex-client
+
+**Windows installation**
+
+The Transifex Client is also available for Windows. You can download the latest version from http://files.transifex.com/transifex-client/0.10/tx.exe. This executable is standalone and does not need to be installed. You can find more details for Windows
+
+To use it, download the executable inside your project, open the cmd program that comes bundled with Windows and hit the command:
+
+    $ cd \path\to\project\
 
 ## Configuration
 
-Configure the TX client
+### Configure the TX client
 
-TODO.
+To initialize a project, use the tx init command. This is very similar to the way most version control systems handle initialization. This command will create a Transifex project in the current directory.
+
+    $ tx init
+    Creating .tx folder...
+    Transifex instance [https://www.transifex.com]:
+
+Press Enter (changing the host name is not recommended)
+
+    ​Creating skeleton...
+    ​Creating config file...
+    ​No configuration file found.
+    ​No entry found for host https://www.transifex.com. Creating...
+    ​Please enter your transifex username: user
+    ​Password: <...>
+    ​Updating /home/username/.transifexrc file...
+    ​​Done.
+
+More details check out http://docs.transifex.com/client/init/#a-sample-client-init
 
 ### Request a new Transifex project
 
 You can request the creation of a new Transifex project via register a issue https://github.com/collective/plone.app.locales/issues/new.
+
+### Request a new Transifex language
+
+You can request the creation of a new Transifex language via register a issue https://github.com/collective/plone.app.locales/issues/new.
+
+More details check out http://docs.transifex.com/projects/adding-and-removing-project-languages/
 
 ### Initialize your project
 

@@ -178,7 +178,7 @@ More details check out http://docs.transifex.com/projects/adding-and-removing-pr
 
 Creates or updates the Gettext files (pot and po files) from the plone.app.locales package.
 
-* [Updating translations for Plone 5] (http://docs.plone.org/develop/plone/i18n/contribute_to_translations.html).
+* [Updating translations for Plone 5](http://docs.plone.org/develop/plone/i18n/contribute_to_translations.html).
 
 * [Updating translations for Plone 4](http://docs.plone.org/4/en/develop/plone/i18n/contribute_to_translations.html).
 
@@ -246,3 +246,4 @@ Display or erase Transifex resources / languages (translations) from Transifex.
 * http://docs.transifex.com/client/delete/
 
 * http://wp-translations.org/display-erase/
+
